@@ -34,6 +34,8 @@ For a concise benefit and USP overview, start with [Value Proposition And USPs](
 
 **Provider disclosure:** Aivana develops the optional commercial visuals below. They are separate from this Codex plugin; installing the plugin does not install or license a visual.
 
+**[Project Intelligence pilot for PMO teams](https://aivana-gmbh.ai/en/powerbi-visuals/project-intelligence?utm_source=github&utm_medium=readme&utm_campaign=pmo_pilot_1490#project-pilot)** · Which milestone is at risk when two tasks need the same person? Aivana configures one Gantt view in your existing Power BI report and walks your team through a dependency and a capacity conflict. Includes a remote workshop, one revision, a live demo and a field mapping guide. One project, €1,490 excluding VAT. Visual licence separate (€149 per user per year excluding VAT). You supply Power BI licences.
+
 | Reporting need | Product and requirements | Trial |
 | --- | --- | --- |
 | Review project dates, dependencies and supplied resource capacity together | [Project Intelligence](https://aivana-gmbh.ai/en/powerbi-visuals/project-intelligence?utm_source=github&utm_medium=readme&utm_campaign=visual_trials_20261029) — Gantt/PMO views, supplied baselines and capacity-conflict review. Changes remain in your planning system; no direct backend writeback. | [Request a Project Intelligence trial](https://aivana-gmbh.ai/en/powerbi-visuals?product=project-intelligence&utm_source=github&utm_medium=readme&utm_campaign=visual_trials_20261029#trial) |
